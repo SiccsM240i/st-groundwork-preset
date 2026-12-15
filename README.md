@@ -23,6 +23,6 @@ Built for long-form consistency, believable NPCs, and prefix-cache efficiency—
 
 ## Companion Extension (Recommended)
 
-If an LLM ever drops or cuts off the bottom `[STATES]` block on a great prose turn (especially MiMo fucks up here often), use the companion **Groundwork – Internal States Fixer** extension to regenerate or repair only the state block in one click:
+If an LLM ever drops or cuts off the bottom `[STATES]` block on a great prose turn (especially MiMo fails up here often), use the companion **Groundwork – Internal States Fixer** extension to regenerate or repair only the state block in one click:
 
 * **Repository & 1-Click ST Install URL:** `https://github.com/SiccsM240i/st-groundwork-states`
