@@ -748,8 +748,7 @@
             "enabled": true,
             "injection_order": 101,
             "injection_trigger": [
-                "swipe",
-                "regenerate"
+                "swipe"
             ]
         }
     ],
